@@ -16,6 +16,9 @@ main:
   - name: Teaching
     url: /teaching
     weight: 40
+  - name: CVEs
+    url: /research/cve/
+    weight: 45
   - name: Contact
     url: /contact
     weight: 50
