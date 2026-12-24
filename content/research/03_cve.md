@@ -4,6 +4,9 @@ subtitle: "Vulnerabilities discovered and responsibly disclosed by the SysSec La
 date: 2026-01-04
 slug: "cve"
 type: page
+_build:
+  list: never
+  render: always
 ---
 This page lists CVEs (Common Vulnerabilities and Exposures) discovered and responsibly disclosed by my group ([SysSec Lab](https://syssec.kaist.ac.kr)) and collaborators, across cellular/baseband, mobile telephony, and networked devices. Entries are listed in reverse chronological order (most recent first).
 

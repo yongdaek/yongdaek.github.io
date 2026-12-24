@@ -1,0 +1,98 @@
+# ============================================================
+#  새 논문 추가 파일  (쉬운 편집용)
+#  사용법:  repo 루트에서  python3 add_pubs.py
+#
+#  규칙
+#   - 블록은 "=== PAPER ===" 로 구분. 복사해서 쓰세요.
+#   - authors 는 세미콜론(;) 으로 구분.
+#   - 이미 사이트에 있는 논문(같은 제목)은 자동으로 건너뜀
+#     (기존 Impact/CVE/Media 등 수작업 내용 보존)
+#   - 비워둘 항목은 빈칸으로. type 은 conference 또는 journal.
+#   - status: 채택 상태 배지 (예: Accepted for Publication). 없으면 빈칸.
+#   - award:  수상 배지 (예: Distinguished Paper Award). 없으면 빈칸.
+#   - link:   여러 줄 가능.  link: 이름 | 주소
+# ============================================================
+
+=== PAPER ===
+title:    Re-Rocking Drones: Systematic Discovery of AM Signals Inducing Control Failure in UAVs
+authors:  Weonji Choi; Dohyun Kim; Sangmin Woo; Yongdae Kim
+venue:    Network and Distributed System Security Symposium (NDSS 2027)
+year:     2027
+type:     conference
+featured: false
+status:   Accepted for Publication
+award:
+link:     DOI | 
+impact:
+media:
+cve:
+
+=== PAPER ===
+title:    Devilray: A Reconfigurable Adversarial Baseline for Revealing Blind Spots in Fake Base Station Detection
+authors:  Taekkyung Oh; Duckwoo Kim; Hansung Bae; Beomseok Oh; CheolJun Park; Tyler Tucker; Nathaniel Bennett; Sangwook Bae; Byeongdo Hong; Patrick Traynor; Yongdae Kim
+venue:    Annual Computer Security Applications Conference (ACSAC 2026)
+year:     2026
+type:     conference
+featured: false
+status:
+award:
+link:     DOI | 
+impact:
+media:
+cve:
+
+=== PAPER ===
+title:    Branch-Level Fault Localization in ADS Planning via Temporal Coverage Analysis
+authors:  Sangmin Woo; Dohyun Kim; Donghwan Shin; Yongdae Kim
+venue:    ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2026)
+year:     2026
+type:     conference
+featured: false
+status:
+award:
+link:     DOI | 
+impact:
+media:
+cve:
+
+=== PAPER ===
+title:    Forewarned Is Not Forearmed: How Coordinated LLMs Shift Reader Opinions in News Comment Sections
+authors:  Wooyoung Go; Yujin Potter; Hyoungshick Kim; Seungjin Ryu; Yongdae Kim
+venue:    Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)
+year:     2026
+type:     conference
+featured: false
+status:
+award:
+link:     ACL Anthology | https://aclanthology.org/2026.emnlp-main.1862/
+impact:
+media:
+cve:
+
+=== PAPER ===
+title:    Enhancing Synchrophasor Reliability Through Network-Based Time Synchronization: KEPCO's Practical Approach
+authors:  Chunghyo Kim; Hanbyul Kim; Sangyoum Lee; Juhwan Noh; Esmaeil Ghahremani; Yongdae Kim
+venue:    IEEE Power and Energy Magazine (2025)
+year:     2025
+type:     journal
+featured: false
+status:
+award:
+link:     DOI | 
+impact:
+media:
+cve:
+
+=== PAPER ===
+title:    OTABase: Enhancing Over-the-Air Testing to Detect Memory Crashes in Cellular Basebands
+authors:  CheolJun Park; Marc Egli; Beomseok Oh; Tuan Dinh Hoang; Suhwan Jeong; Martin Crettol; Insu Yun; Mathias Payer; Yongdae Kim
+venue:    Annual Computer Security Applications Conference (ACSAC 2025)
+year:     2025
+type:     conference
+featured: false
+status:
+award:
+link:     DOI | 
+impact:
+media:
+cve:
