@@ -5,6 +5,9 @@ date: 2025-01-04
 type: page
 ---
 Over the past 15 years, I have been working on various issues on cellular security and published more than 18 papers in this topic. This page provides an overview of my research in this field and highlights the main findings and insights gained as well as its impact.
+## Research Showcase
+{{< youtube 8mx4I_VnxlI >}}
+*A 15-minute archive of our cellular security research (2014–2025), from the lab's YouTube channel.*
 ## Insights and Motivations
 My research focuses on a variety of cellular topics including privacy, accounting, application security, Middleboxes, automatic performance analysis, semi-automatic security testing and analysis, physical layers, and even solutions to criminal activities. My group conducts hands-on experiments on live commercial networks, commercial testbeds, and smartphones. We have also engaged with representatives from governments, law enforcement, and standard bodies such as 3GPP/GSMA, as well as researchers from network and mobile device vendors and cellular network operators. Through these studies, experiments, and interactions, I have identified several problems the cellular industry is facing, which have become the motivation for my research. I believe that these problems are the root cause of many of the vulnerabilities identified by researchers. 
 - **Pr1:** Every decade, a new cellular generation is introduced, including new design, implementation and deployment. This can potentially lead to new vulnerabilities. 
