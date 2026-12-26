@@ -8,7 +8,7 @@ _build:
   list: never
   render: always
 ---
-This page lists CVEs (Common Vulnerabilities and Exposures) discovered and responsibly disclosed by my group ([SysSec Lab](https://syssec.kaist.ac.kr)) and collaborators, across cellular/baseband, mobile telephony, and networked devices. Entries are listed in reverse chronological order (most recent first).
+This page lists CVEs (Common Vulnerabilities and Exposures) and GSMA Coordinated Vulnerability Disclosures (CVDs) discovered and responsibly disclosed by my group ([SysSec Lab](https://syssec.kaist.ac.kr)) and collaborators, across cellular/baseband, mobile telephony, and networked devices. Entries are listed in reverse chronological order (most recent first).
 
 1. **[CVE-2026-86963](https://nvd.nist.gov/vuln/detail/CVE-2026-86963)** — An attacker in a privileged network position can cause a denial of service in the baseband — Vendor: Apple — CVSS: not published (Apple) — Reported by: Beomseok Oh and Yongdae Kim
 2. **[CVE-2026-58798](https://nvd.nist.gov/vuln/detail/CVE-2026-58798)** — Memory corruption in the Samsung Exynos baseband — Vendor: Google (Pixel) — CVSS: High (vendor severity) — Reported by: Beomseok Oh and Yongdae Kim
@@ -61,3 +61,11 @@ This page lists CVEs (Common Vulnerabilities and Exposures) discovered and respo
 49. **[CVE-2018-19987](https://nvd.nist.gov/vuln/detail/CVE-2018-19987)** — OS command injection through the IsAccessPoint field in SetAccessPointMode — Vendor: D-Link — CVSS: 9.8 — Reported by: Mingeun Kim, KAIST SysSec Lab
 50. **[CVE-2018-19986](https://nvd.nist.gov/vuln/detail/CVE-2018-19986)** — OS command injection through the RemotePort field in SetRouterSettings — Vendor: D-Link — CVSS: 9.8 — Reported by: Mingeun Kim, KAIST SysSec Lab
 51. **[CVE-2015-6614](https://nvd.nist.gov/vuln/detail/CVE-2015-6614)** — Crafted applications can bypass telephony interface restrictions, enabling unauthorized data transfers or denial of service — Vendor: Google/Android — CVSS: 5.8 (v2) — Reported by: Hongil Kim, Dongkwan Kim, Minhee Kwon, Hyungseok Han, Yeongjin Jang, Dongsu Han, Taesoo Kim, and Yongdae Kim
+
+## GSMA Coordinated Vulnerability Disclosures (CVD)
+
+Design-level vulnerabilities in cellular standards are acknowledged by GSMA through its CVD programme rather than assigned CVEs.
+
+1. **[CVD-2026-0115](https://www.gsma.com/solutions-and-impact/technologies/security/gsma-mobile-security-research-acknowledgements/)** — Relay-based denial of service exploiting location restrictions (5GMM cause #78) in non-terrestrial networks — Paper: Denied by Border (WiSec 2026) — Reported by: Kwangmin Kim, Taekkyung Oh, and Yongdae Kim
+2. **[CVD-2023-0077](https://www.gsma.com/solutions-and-impact/technologies/security/gsma-mobile-security-research-acknowledgements/)** — Unprotected LTE uplink scheduling (SR/BSR) lets an attacker force a victim device to transmit continuously, enabling physical localization — Paper: UMA (MobiCom 2024) — Reported by: Taekkyung Oh, Sangwook Bae, Junho Ahn, Hoang Dinh Tuan, Yonghwa Lee, and Yongdae Kim
+3. **[CVD-2023-0070](https://www.gsma.com/solutions-and-impact/technologies/security/gsma-mobile-security-research-acknowledgements/)** — Unprotected LTE radio control (uplink power control) lets an attacker boost a victim device's transmit power, enabling physical localization — Paper: UMA (MobiCom 2024) — Reported by: Taekkyung Oh, Sangwook Bae, Junho Ahn, and Yongdae Kim
