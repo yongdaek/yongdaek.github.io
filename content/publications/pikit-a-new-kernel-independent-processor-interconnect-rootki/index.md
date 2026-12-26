@@ -7,7 +7,7 @@ authors:
 - Eunsoo Kim
 - Yongdae Kim
 - John Kim
-date: '2016-01-01'
+date: '2016-08-10'
 publication: 25th USENIX Security Symposium, USENIX Security 16, Austin, TX, USA, August 10-12, 2016
 publication_types:
 - '1'

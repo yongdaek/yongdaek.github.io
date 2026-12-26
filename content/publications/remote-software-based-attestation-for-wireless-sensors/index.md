@@ -5,7 +5,7 @@ authors:
 - Karthikeyan Mahadevan
 - Vishal Kher
 - Yongdae Kim
-date: '2005-01-01'
+date: '2005-07-13'
 publication: Security and Privacy in Ad-hoc and Sensor Networks, Second European Workshop, ESAS 2005, Visegrad, Hungary, July 13-14, 2005, Revised Selected Papers
 publication_types:
 - '1'

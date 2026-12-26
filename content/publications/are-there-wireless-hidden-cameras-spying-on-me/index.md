@@ -10,7 +10,7 @@ authors:
 - Yongdae Kim
 - Kang G. Shin
 - Choong-Hoon Lee
-date: '2022-01-01'
+date: '2022-12-05'
 publication: Annual Computer Security Applications Conference, ACSAC 2022, Austin, TX, USA, December 5-9, 2022
 publication_types:
 - '1'

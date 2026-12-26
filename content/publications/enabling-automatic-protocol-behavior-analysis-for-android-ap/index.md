@@ -10,7 +10,7 @@ authors:
 - Yongdae Kim
 - Jonghyup Lee
 - Dongsu Han
-date: '2016-01-01'
+date: '2016-12-12'
 publication: Proceedings of the 12th International on Conference on emerging Networking EXperiments and Technologies, CoNEXT 2016, Irvine, California, USA, December 12-15, 2016
 publication_types:
 - '1'

@@ -5,7 +5,7 @@ authors:
 - Mincheol Son
 - Sooel Son
 - Yongdae Kim
-date: '2019-01-01'
+date: '2019-02-27'
 publication: Proceedings of the 20th International Workshop on Mobile Computing Systems and Applications, HotMobile 2019, Santa Cruz, CA, USA, February 27-28, 2019
 publication_types:
 - '1'

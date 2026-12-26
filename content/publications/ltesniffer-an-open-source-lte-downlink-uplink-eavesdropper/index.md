@@ -9,7 +9,7 @@ authors:
 - Junho Ahn
 - Beomseok Oh
 - Yongdae Kim
-date: '2023-01-01'
+date: '2023-05-29'
 publication: Proceedings of the 16th ACM Conference on Security and Privacy in Wireless and Mobile Networks, WiSec 2023, Guildford, United Kingdom, 29 May 2023 - 1 June 2023
 publication_types:
 - '1'

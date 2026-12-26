@@ -5,7 +5,7 @@ authors:
 - Maithili Narasimha
 - Fabio Maino
 - Gene Tsudik
-date: '2002-01-01'
+date: '2002-12-11'
 publication: Proceedings of the First International IEEE Security in Storage Workshop, SISW 2002, Greenbelt, Maryland, USA, December 11, 2002
 publication_types:
 - '1'

@@ -9,7 +9,7 @@ authors:
 - Kevin Fu
 - Yongdae Kim
 - Wenyuan Xu
-date: '2013-01-01'
+date: '2013-05-19'
 publication: 2013 IEEE Symposium on Security and Privacy, SP 2013, Berkeley, CA, USA, May 19-22, 2013
 publication_types:
 - '1'

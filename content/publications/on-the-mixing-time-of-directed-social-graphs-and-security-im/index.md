@@ -5,7 +5,7 @@ authors:
 - Huy Tran
 - Nicholas Hopper
 - Yongdae Kim
-date: '2012-01-01'
+date: '2012-05-02'
 publication: 7th ACM Symposium on Information, Compuer and Communications Security, ASIACCS '12, Seoul, Korea, May 2-4, 2012
 publication_types:
 - '1'

@@ -6,7 +6,7 @@ authors:
 - Young-Seok Park
 - Jaeyeong Choi
 - Yongdae Kim
-date: '2015-01-01'
+date: '2015-08-20'
 publication: Information Security Applications - 16th International Workshop, WISA 2015, Jeju Island, Korea, August 20-22, 2015, Revised Selected Papers
 publication_types:
 - '1'

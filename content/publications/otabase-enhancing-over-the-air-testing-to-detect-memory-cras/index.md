@@ -10,7 +10,7 @@ authors:
 - Insu Yun
 - Mathias Payer
 - Yongdae Kim
-date: '2025-01-01'
+date: '2025-12-08'
 publication: 'Annual Computer Security Applications Conference (ACSAC 2025)'
 publication_types:
 - '1'

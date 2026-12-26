@@ -5,7 +5,7 @@ authors:
 - Yongdae Kim
 - Kwangjo Kim
 - DaeHyun Ryu
-date: '2003-01-01'
+date: '2003-10-16'
 publication: Applied Cryptography and Network Security, First International Conference, ACNS 2003. Kunming, China, October 16-19, 2003, Proceedings
 publication_types:
 - '1'

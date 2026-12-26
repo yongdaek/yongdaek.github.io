@@ -4,7 +4,7 @@ authors:
 - Ashutosh Jaiswal
 - Yongdae Kim
 - Maria L. Gini
-date: '2003-01-01'
+date: '2003-09-30'
 publication: Proceedings of the 5th International Conference on Electronic Commerce, ICEC 2003, Pittsburgh, Pennsylvania, USA, September 30 - October 03, 2003
 publication_types:
 - '1'

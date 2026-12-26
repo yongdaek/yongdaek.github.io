@@ -7,7 +7,7 @@ authors:
 - Suryeon Kim
 - Yeongjin Jang
 - Yongdae Kim
-date: '2020-01-01'
+date: '2020-12-07'
 publication: 'ACSAC ''20: Annual Computer Security Applications Conference, Virtual Event / Austin, TX, USA, 7-11 December, 2020'
 publication_types:
 - '1'

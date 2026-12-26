@@ -9,7 +9,7 @@ authors:
 - Min Suk Kang
 - Nils Ole Tippenhauer
 - Yongdae Kim
-date: '2024-01-01'
+date: '2024-11-18'
 publication: Proceedings of the 30th Annual International Conference on Mobile Computing and Networking, ACM MobiCom 2024, Washington D.C., DC, USA, November 18-22, 2024
 publication_types:
 - '1'

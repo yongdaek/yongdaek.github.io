@@ -5,7 +5,7 @@ authors:
 - Eugene Y. Vasserman
 - Nicholas Hopper
 - Yongdae Kim
-date: '2007-01-01'
+date: '2007-06-25'
 publication: 27th IEEE International Conference on Distributed Computing Systems (ICDCS 2007), June 25-29, 2007, Toronto, Ontario, Canada
 publication_types:
 - '1'

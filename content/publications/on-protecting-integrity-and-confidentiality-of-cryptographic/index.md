@@ -4,7 +4,7 @@ authors:
 - Aaram Yun
 - Chunhui Shi
 - Yongdae Kim
-date: '2009-01-01'
+date: '2009-11-13'
 publication: Proceedings of the first ACM Cloud Computing Security Workshop, CCSW 2009, Chicago, IL, USA, November 13, 2009
 publication_types:
 - '1'

@@ -6,7 +6,7 @@ authors:
 - Yongdae Kim
 - Seungwon Shin
 - Myungchul Kim
-date: '2014-01-01'
+date: '2014-09-17'
 publication: Research in Attacks, Intrusions and Defenses - 17th International Symposium, RAID 2014, Gothenburg, Sweden, September 17-19, 2014. Proceedings
 publication_types:
 - '1'

@@ -10,7 +10,7 @@ authors:
 - Theo Schlossnagle
 - John L. Schultz
 - Gene Tsudik
-date: '2000-01-01'
+date: '2000-04-10'
 publication: Proceedings of the 20th International Conference on Distributed Computing Systems, Taipei, Taiwan, April 10-13, 2000
 publication_types:
 - '1'

@@ -6,7 +6,7 @@ authors:
 - Yongdae Kim
 - Seungwon Shin
 - Sooel Son
-date: '2019-01-01'
+date: '2019-05-13'
 publication: The World Wide Web Conference, WWW 2019, San Francisco, CA, USA, May 13-17, 2019
 publication_types:
 - '1'

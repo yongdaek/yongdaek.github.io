@@ -3,7 +3,7 @@ title: Efficient Cryptographic Primitives for Private Data Mining
 authors:
 - Mark Shaneck
 - Yongdae Kim
-date: '2010-01-01'
+date: '2010-01-05'
 publication: 43rd Hawaii International International Conference on Systems Science (HICSS-43 2010), Proceedings, 5-8 January 2010, Koloa, Kauai, HI, USA
 publication_types:
 - '1'

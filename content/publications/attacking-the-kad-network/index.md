@@ -8,7 +8,7 @@ authors:
 - Denis Foo Kune
 - Nicholas Hopper
 - Yongdae Kim
-date: '2008-01-01'
+date: '2008-09-22'
 publication: 4th International ICST Conference on Security and Privacy in Communication Networks, SECURECOMM 2008, Istanbul, Turkey, September 22-25, 2008
 publication_types:
 - '1'

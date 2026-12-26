@@ -4,7 +4,7 @@ authors:
 - Minjeong Kim
 - Yujin Kwon
 - Yongdae Kim
-date: '2019-01-01'
+date: '2019-06-17'
 publication: 2019 IEEE European Symposium on Security and Privacy Workshops, EuroS\&P Workshops 2019, Stockholm, Sweden, June 17-19, 2019
 publication_types:
 - '1'

@@ -3,7 +3,7 @@ title: Using Principal Component Analysis for Practical Biasing of Power Traces 
 authors:
 - Yongdae Kim
 - Haengseok Ko
-date: '2013-01-01'
+date: '2013-11-27'
 publication: Information Security and Cryptology - ICISC 2013 - 16th International Conference, Seoul, Korea, November 27-29, 2013, Revised Selected Papers
 publication_types:
 - '1'

@@ -8,7 +8,7 @@ authors:
 - Antonio Bianchi
 - Yongdae Kim
 - Dongyan Xu
-date: '2024-01-01'
+date: '2024-05-19'
 publication: IEEE Symposium on Security and Privacy, SP 2024, San Francisco, CA, USA, May 19-23, 2024
 publication_types:
 - '1'

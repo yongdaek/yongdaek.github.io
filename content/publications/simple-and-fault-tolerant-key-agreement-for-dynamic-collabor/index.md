@@ -4,7 +4,7 @@ authors:
 - Yongdae Kim
 - Adrian Perrig
 - Gene Tsudik
-date: '2000-01-01'
+date: '2000-11-01'
 publication: CCS 2000, Proceedings of the 7th ACM Conference on Computer and Communications Security, Athens, Greece, November 1-4, 2000
 publication_types:
 - '1'

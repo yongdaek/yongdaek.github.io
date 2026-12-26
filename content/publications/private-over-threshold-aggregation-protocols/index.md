@@ -5,7 +5,7 @@ authors:
 - Abedelaziz Mohaisen
 - Jung Hee Cheon
 - Yongdae Kim
-date: '2012-01-01'
+date: '2012-11-28'
 publication: Information Security and Cryptology - ICISC 2012 - 15th International Conference, Seoul, Korea, November 28-30, 2012, Revised Selected Papers
 publication_types:
 - '1'

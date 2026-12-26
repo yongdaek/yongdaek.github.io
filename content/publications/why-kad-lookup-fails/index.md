@@ -5,7 +5,7 @@ authors:
 - Eric Chan-Tin
 - Nicholas Hopper
 - Yongdae Kim
-date: '2009-01-01'
+date: '2009-09-09'
 publication: Proceedings P2P 2009, Ninth International Conference on Peer-to-Peer Computing, 9-11 September 2009, Seattle, Washington, USA
 publication_types:
 - '1'

@@ -5,7 +5,7 @@ authors:
 - Huy Tran
 - Nicholas Hopper
 - Yongdae Kim
-date: '2011-01-01'
+date: '2011-06-20'
 publication: 31st IEEE International Conference on Distributed Computing Systems Workshops (ICDCS 2011 Workshops), 20-24 June 2011, Minneapolis, Minnesota, USA
 publication_types:
 - '1'

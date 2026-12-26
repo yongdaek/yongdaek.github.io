@@ -6,7 +6,7 @@ authors:
 - Beomseok Oh
 - CheolJun Park
 - Yongdae Kim
-date: '2025-01-01'
+date: '2025-10-13'
 publication: Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security, CCS 2025, Taipei, Taiwan, October 13-17, 2025
 publication_types:
 - '1'

@@ -6,7 +6,7 @@ authors:
 - Jaehoon Kim
 - Dongkwan Kim
 - Yongdae Kim
-date: '2023-01-01'
+date: '2023-02-27'
 publication: 30th Annual Network and Distributed System Security Symposium, NDSS 2023, San Diego, California, USA, February 27 - March 3, 2023
 publication_types:
 - '1'

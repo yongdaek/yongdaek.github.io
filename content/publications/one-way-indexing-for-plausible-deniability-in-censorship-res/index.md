@@ -5,7 +5,7 @@ authors:
 - Victor Heorhiadi
 - Nicholas Hopper
 - Yongdae Kim
-date: '2012-01-01'
+date: '2012-08-06'
 publication: 2nd USENIX Workshop on Free and Open Communications on the Internet, FOCI '12, Bellevue, WA, USA, August 6, 2012
 publication_types:
 - '1'

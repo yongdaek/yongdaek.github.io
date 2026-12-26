@@ -6,7 +6,7 @@ authors:
 - Shinae Woo
 - KyoungSoo Park
 - Yongdae Kim
-date: '2013-01-01'
+date: '2013-02-26'
 publication: 14th Workshop on Mobile Computing Systems and Applications, HotMobile '13, Jekyll Island, GA, USA, February 26-27, 2013
 publication_types:
 - '1'

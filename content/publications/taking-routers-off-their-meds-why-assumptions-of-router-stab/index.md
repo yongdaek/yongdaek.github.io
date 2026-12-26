@@ -5,7 +5,7 @@ authors:
 - Christopher Thompson
 - Nicholas Hopper
 - Yongdae Kim
-date: '2012-01-01'
+date: '2012-02-05'
 publication: 19th Annual Network and Distributed System Security Symposium, NDSS 2012, San Diego, California, USA, February 5-8, 2012
 publication_types:
 - '1'

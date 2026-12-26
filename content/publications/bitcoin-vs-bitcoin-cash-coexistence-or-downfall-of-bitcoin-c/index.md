@@ -5,7 +5,7 @@ authors:
 - Hyoungshick Kim
 - Jinwoo Shin
 - Yongdae Kim
-date: '2019-01-01'
+date: '2019-05-19'
 publication: 2019 IEEE Symposium on Security and Privacy, SP 2019, San Francisco, CA, USA, May 19-23, 2019
 publication_types:
 - '1'

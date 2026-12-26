@@ -8,7 +8,7 @@ authors:
 - Byeongdo Hong
 - Jiseong Noh
 - Yongdae Kim
-date: '2017-01-01'
+date: '2017-04-26'
 publication: 2017 IEEE European Symposium on Security and Privacy, EuroS\&P 2017, Paris, France, April 26-28, 2017
 publication_types:
 - '1'

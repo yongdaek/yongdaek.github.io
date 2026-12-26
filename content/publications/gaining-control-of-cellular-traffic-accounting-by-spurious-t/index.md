@@ -7,7 +7,7 @@ authors:
 - Yongdae Kim
 - Denis Foo Kune
 - KyoungSoo Park
-date: '2014-01-01'
+date: '2014-02-23'
 publication: 21st Annual Network and Distributed System Security Symposium, NDSS 2014, San Diego, California, USA, February 23-26, 2014
 publication_types:
 - '1'

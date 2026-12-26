@@ -5,7 +5,7 @@ authors:
 - Jung Hee Cheon
 - Yongdae Kim
 - Jaeil Lee
-date: '2006-01-01'
+date: '2006-08-28'
 publication: Information Security Applications, 7th International Workshop, WISA 2006, Jeju Island, Korea, August 28-30, 2006, Revised Selected Papers
 publication_types:
 - '1'

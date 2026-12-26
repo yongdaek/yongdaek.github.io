@@ -8,7 +8,7 @@ authors:
 - Hyunwoo Choi
 - Eunkyu Lee
 - Yongdae Kim
-date: '2016-01-01'
+date: '2016-08-25'
 publication: Information Security Applications - 17th International Workshop, WISA 2016, Jeju Island, Korea, August 25-27, 2016, Revised Selected Papers
 publication_types:
 - '1'

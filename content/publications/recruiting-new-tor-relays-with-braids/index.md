@@ -4,7 +4,7 @@ authors:
 - Rob Jansen
 - Nicholas Hopper
 - Yongdae Kim
-date: '2010-01-01'
+date: '2010-10-04'
 publication: Proceedings of the 17th ACM Conference on Computer and Communications Security, CCS 2010, Chicago, Illinois, USA, October 4-8, 2010
 publication_types:
 - '1'

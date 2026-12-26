@@ -6,7 +6,7 @@ authors:
 - Minjeong Kim
 - Dawn Song
 - Yongdae Kim
-date: '2019-01-01'
+date: '2019-10-21'
 publication: Proceedings of the 1st ACM Conference on Advances in Financial Technologies, AFT 2019, Zurich, Switzerland, October 21-23, 2019
 publication_types:
 - '1'

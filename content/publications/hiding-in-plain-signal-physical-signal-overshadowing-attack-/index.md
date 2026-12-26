@@ -7,7 +7,7 @@ authors:
 - Hongil Kim
 - Song Min Kim
 - Yongdae Kim
-date: '2019-01-01'
+date: '2019-08-14'
 publication: 28th USENIX Security Symposium, USENIX Security 2019, Santa Clara, CA, USA, August 14-16, 2019
 publication_types:
 - '1'

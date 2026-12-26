@@ -4,7 +4,7 @@ authors:
 - Joengmin Hwang
 - Tian He
 - Yongdae Kim
-date: '2007-01-01'
+date: '2007-11-06'
 publication: Proceedings of the 5th International Conference on Embedded Networked Sensor Systems, SenSys 2007, Sydney, NSW, Australia, November 6-9, 2007
 publication_types:
 - '1'

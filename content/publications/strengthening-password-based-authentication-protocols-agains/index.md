@@ -5,7 +5,7 @@ authors:
 - Yongdae Kim
 - Vishal Kher
 - Taekyoung Kwon
-date: '2005-01-01'
+date: '2005-06-07'
 publication: Applied Cryptography and Network Security, Third International Conference, ACNS 2005, New York, NY, USA, June 7-10, 2005, Proceedings
 publication_types:
 - '1'

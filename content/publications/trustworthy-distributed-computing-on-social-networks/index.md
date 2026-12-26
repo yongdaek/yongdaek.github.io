@@ -5,7 +5,7 @@ authors:
 - Huy Tran
 - Abhishek Chandra
 - Yongdae Kim
-date: '2013-01-01'
+date: '2013-05-08'
 publication: 8th ACM Symposium on Information, Computer and Communications Security, ASIA CCS '13, Hangzhou, China - May 08 - 10, 2013
 publication_types:
 - '1'

@@ -6,7 +6,7 @@ authors:
 - Dongkwan Kim
 - Sooel Son
 - Yongdae Kim
-date: '2019-01-01'
+date: '2019-08-12'
 publication: 13th USENIX Workshop on Offensive Technologies, WOOT 2019, Santa Clara, CA, USA, August 12-13, 2019
 publication_types:
 - '1'

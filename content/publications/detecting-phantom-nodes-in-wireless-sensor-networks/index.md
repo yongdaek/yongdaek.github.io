@@ -4,7 +4,7 @@ authors:
 - Joengmin Hwang
 - Tian He
 - Yongdae Kim
-date: '2007-01-01'
+date: '2007-05-06'
 publication: INFOCOM 2007. 26th IEEE International Conference on Computer Communications, Joint Conference of the IEEE Computer and Communications Societies, 6-12 May 2007, Anchorage, Alaska, USA
 publication_types:
 - '1'

@@ -9,7 +9,7 @@ authors:
 - Dongsu Han
 - Sooel Son
 - Seungwon Shin
-date: '2019-01-01'
+date: '2019-02-24'
 publication: 26th Annual Network and Distributed System Security Symposium, NDSS 2019, San Diego, California, USA, February 24-27, 2019
 publication_types:
 - '1'

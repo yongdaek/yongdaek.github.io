@@ -5,7 +5,7 @@ authors:
 - Yongdae Kim
 - Cristina Nita-Rotaru
 - Gene Tsudik
-date: '2002-01-01'
+date: '2002-07-02'
 publication: Proceedings of the 22nd International Conference on Distributed Computing Systems (ICDCS'02), Vienna, Austria, July 2-5, 2002
 publication_types:
 - '1'

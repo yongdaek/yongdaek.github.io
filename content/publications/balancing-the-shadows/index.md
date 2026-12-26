@@ -6,7 +6,7 @@ authors:
 - Victor Heorhiadi
 - Nicholas Hopper
 - Yongdae Kim
-date: '2010-01-01'
+date: '2010-10-04'
 publication: Proceedings of the 2010 ACM Workshop on Privacy in the Electronic Society, WPES 2010, Chicago, Illinois, USA, October 4, 2010
 publication_types:
 - '1'

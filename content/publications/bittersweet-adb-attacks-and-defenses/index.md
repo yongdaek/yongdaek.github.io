@@ -5,7 +5,7 @@ authors:
 - Sungho Lee
 - Yongdae Kim
 - Sukyoung Ryu
-date: '2015-01-01'
+date: '2015-04-14'
 publication: Proceedings of the 10th ACM Symposium on Information, Computer and Communications Security, ASIA CCS '15, Singapore, April 14-17, 2015
 publication_types:
 - '1'

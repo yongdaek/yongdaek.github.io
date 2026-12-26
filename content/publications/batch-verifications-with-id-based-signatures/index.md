@@ -4,7 +4,7 @@ authors:
 - HyoJin Yoon
 - Jung Hee Cheon
 - Yongdae Kim
-date: '2004-01-01'
+date: '2004-12-02'
 publication: Information Security and Cryptology - ICISC 2004, 7th International Conference, Seoul, Korea, December 2-3, 2004, Revised Selected Papers
 publication_types:
 - '1'

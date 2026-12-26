@@ -6,7 +6,7 @@ authors:
 - CheolJun Park
 - Insu Yun
 - Yongdae Kim
-date: '2021-01-01'
+date: '2021-02-21'
 publication: 28th Annual Network and Distributed System Security Symposium, NDSS 2021, virtually, February 21-25, 2021
 publication_types:
 - '1'

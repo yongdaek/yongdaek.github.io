@@ -6,7 +6,7 @@ authors:
 - Hun Jeong Kang
 - Yongdae Kim
 - DaeHun Nyang
-date: '2011-01-01'
+date: '2011-02-21'
 publication: Proceedings of the 5th International Conference on Ubiquitous Information Management and Communication, ICUIMC 2011, Seoul, Republic of Korea, February 21 - 23, 2011
 publication_types:
 - '1'

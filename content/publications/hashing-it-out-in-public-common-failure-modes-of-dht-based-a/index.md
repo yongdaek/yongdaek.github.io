@@ -4,7 +4,7 @@ authors:
 - Andrew Tran
 - Nicholas Hopper
 - Yongdae Kim
-date: '2009-01-01'
+date: '2009-11-09'
 publication: Proceedings of the 2009 ACM Workshop on Privacy in the Electronic Society, WPES 2009, Chicago, Illinois, USA, November 9, 2009
 publication_types:
 - '1'

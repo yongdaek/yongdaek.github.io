@@ -7,7 +7,7 @@ authors:
 - Hocheol Shin
 - Jaeyeong Choi
 - Yongdae Kim
-date: '2016-01-01'
+date: '2016-07-18'
 publication: Proceedings of the 9th ACM Conference on Security \& Privacy in Wireless and Mobile Networks, WISEC 2016, Darmstadt, Germany, July 18-22, 2016
 publication_types:
 - '1'

@@ -4,7 +4,7 @@ authors:
 - Abedelaziz Mohaisen
 - Aaram Yun
 - Yongdae Kim
-date: '2010-01-01'
+date: '2010-11-01'
 publication: Proceedings of the 10th ACM SIGCOMM Internet Measurement Conference, IMC 2010, Melbourne, Australia - November 1-3, 2010
 publication_types:
 - '1'

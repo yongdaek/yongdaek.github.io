@@ -4,7 +4,7 @@ authors:
 - DaeGeun Yoon
 - Taejoong Chung
 - Yongdae Kim
-date: '2023-01-01'
+date: '2023-12-04'
 publication: Annual Computer Security Applications Conference, ACSAC 2023, Austin, TX, USA, December 4-8, 2023
 publication_types:
 - '1'

@@ -2,7 +2,7 @@
 title: Successful Profiling Attacks with Different Measurement Environments for Each Phase
 authors:
 - Yongdae Kim
-date: '2014-01-01'
+date: '2014-08-25'
 publication: Information Security Applications - 15th International Workshop, WISA 2014, Jeju Island, Korea, August 25-27, 2014. Revised Selected Papers
 publication_types:
 - '1'

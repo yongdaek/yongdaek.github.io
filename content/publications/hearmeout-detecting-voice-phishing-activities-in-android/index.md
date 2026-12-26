@@ -6,7 +6,7 @@ authors:
 - Seongil Wi
 - Yongdae Kim
 - Sooel Son
-date: '2022-01-01'
+date: '2022-06-27'
 publication: 'MobiSys ''22: The 20th Annual International Conference on Mobile Systems, Applications and Services, Portland, Oregon, 27 June 2022 - 1 July 2022'
 publication_types:
 - '1'

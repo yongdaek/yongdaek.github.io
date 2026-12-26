@@ -4,7 +4,7 @@ authors:
 - Mark Shaneck
 - Yongdae Kim
 - Vipin Kumar
-date: '2006-01-01'
+date: '2006-12-18'
 publication: Workshops Proceedings of the 6th IEEE International Conference on Data Mining (ICDM 2006), 18-22 December 2006, Hong Kong, China
 publication_types:
 - '1'

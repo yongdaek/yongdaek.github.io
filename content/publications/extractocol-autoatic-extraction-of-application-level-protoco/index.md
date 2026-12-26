@@ -7,7 +7,7 @@ authors:
 - Yongdae Kim
 - Jonghyup Lee
 - Dongsu Han
-date: '2015-01-01'
+date: '2015-08-17'
 publication: Proceedings of the 2015 ACM Conference on Special Interest Group on Data Communication, SIGCOMM 2015, London, United Kingdom, August 17-21, 2015
 publication_types:
 - '1'

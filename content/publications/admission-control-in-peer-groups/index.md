@@ -4,7 +4,7 @@ authors:
 - Yongdae Kim
 - Daniele Mazzocchi
 - Gene Tsudik
-date: '2003-01-01'
+date: '2003-04-16'
 publication: 2nd IEEE International Symposium on Network Computing and Applications (NCA 2003), 16-18 April 2003, Cambridge, MA, USA
 publication_types:
 - '1'

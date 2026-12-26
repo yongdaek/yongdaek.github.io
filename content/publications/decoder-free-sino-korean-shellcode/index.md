@@ -5,7 +5,7 @@ authors:
 - Jeong Oh Kye
 - Yongdae Kim
 - Hae Young Lee
-date: '2016-01-01'
+date: '2016-08-24'
 publication: International Conference on Software Security and Assurance, ICSSA 2016, St. Pölten, Austria, August 24-25, 2016
 publication_types:
 - '1'

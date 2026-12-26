@@ -53,3 +53,6 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+
+# Show accepted papers with future conference dates
+buildFuture: true

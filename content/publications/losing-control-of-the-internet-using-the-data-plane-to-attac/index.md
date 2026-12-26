@@ -7,7 +7,7 @@ authors:
 - Nicholas Hopper
 - Yongdae Kim
 - Eugene Y. Vasserman
-date: '2011-01-01'
+date: '2011-02-06'
 publication: Proceedings of the Network and Distributed System Security Symposium, NDSS 2011, San Diego, California, USA, 6th February - 9th February 2011
 publication_types:
 - '1'

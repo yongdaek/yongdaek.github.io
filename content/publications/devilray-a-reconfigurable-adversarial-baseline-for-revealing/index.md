@@ -12,7 +12,7 @@ authors:
 - Byeongdo Hong
 - Patrick Traynor
 - Yongdae Kim
-date: '2026-01-01'
+date: '2026-12-07'
 publication: 'Annual Computer Security Applications Conference (ACSAC 2026)'
 publication_types:
 - '1'

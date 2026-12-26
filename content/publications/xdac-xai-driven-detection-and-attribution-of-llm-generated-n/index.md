@@ -5,7 +5,7 @@ authors:
 - Hyoungshick Kim
 - Alice Oh
 - Yongdae Kim
-date: '2025-01-01'
+date: '2025-07-27'
 publication: 'Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2025, Vienna, Austria, July 27 - August 1, 2025'
 publication_types:
 - '1'

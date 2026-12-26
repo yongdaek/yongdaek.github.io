@@ -9,7 +9,7 @@ authors:
 - Kibum Choi
 - Jungwoo Choi
 - Yongdae Kim
-date: '2015-01-01'
+date: '2015-08-12'
 publication: 24th USENIX Security Symposium, USENIX Security 15, Washington, D.C., USA, August 12-14, 2015
 publication_types:
 - '1'

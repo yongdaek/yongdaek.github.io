@@ -6,7 +6,7 @@ authors:
 - James Tyra
 - Nicholas Hopper
 - Yongdae Kim
-date: '2009-01-01'
+date: '2009-11-09'
 publication: Proceedings of the 2009 ACM Conference on Computer and Communications Security, CCS 2009, Chicago, Illinois, USA, November 9-13, 2009
 publication_types:
 - '1'

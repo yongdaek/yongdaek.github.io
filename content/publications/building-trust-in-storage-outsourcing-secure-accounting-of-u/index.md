@@ -3,7 +3,7 @@ title: 'Building Trust in Storage Outsourcing: Secure Accounting of Utility Stor
 authors:
 - Vishal Kher
 - Yongdae Kim
-date: '2007-01-01'
+date: '2007-10-10'
 publication: 26th IEEE Symposium on Reliable Distributed Systems (SRDS 2007), Beijing, China, October 10-12, 2007
 publication_types:
 - '1'

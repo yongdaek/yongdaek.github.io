@@ -4,7 +4,7 @@ authors:
 - Byeongdo Hong
 - Sangwook Bae
 - Yongdae Kim
-date: '2018-01-01'
+date: '2018-02-18'
 publication: 25th Annual Network and Distributed System Security Symposium, NDSS 2018, San Diego, California, USA, February 18-21, 2018
 publication_types:
 - '1'

@@ -6,7 +6,7 @@ authors:
 - Young-Seok Park
 - Yujin Kwon
 - Yongdae Kim
-date: '2016-01-01'
+date: '2016-08-08'
 publication: 10th USENIX Workshop on Offensive Technologies, WOOT 16, Austin, TX, USA, August 8-9, 2016
 publication_types:
 - '1'

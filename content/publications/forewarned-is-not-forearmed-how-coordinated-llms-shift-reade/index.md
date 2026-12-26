@@ -6,7 +6,7 @@ authors:
 - Hyoungshick Kim
 - Seungjin Ryu
 - Yongdae Kim
-date: '2026-01-01'
+date: '2026-10-24'
 publication: 'Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)'
 publication_types:
 - '1'

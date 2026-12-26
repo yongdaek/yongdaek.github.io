@@ -12,7 +12,7 @@ authors:
 - Nicholas Hopper
 - David Dagon
 - Yongdae Kim
-date: '2009-01-01'
+date: '2009-03-10'
 publication: Proceedings of the 2009 ACM Symposium on Information, Computer and Communications Security, ASIACCS 2009, Sydney, Australia, March 10-12, 2009
 publication_types:
 - '1'

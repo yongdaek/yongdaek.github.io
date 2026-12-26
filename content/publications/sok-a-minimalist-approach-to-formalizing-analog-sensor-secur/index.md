@@ -7,7 +7,7 @@ authors:
 - Wenyuan Xu
 - Yongdae Kim
 - Kevin Fu
-date: '2020-01-01'
+date: '2020-05-18'
 publication: 2020 IEEE Symposium on Security and Privacy, SP 2020, San Francisco, CA, USA, May 18-21, 2020
 publication_types:
 - '1'

@@ -7,7 +7,7 @@ authors:
 - Dongkwan Kim
 - Yongdae Kim
 - Insu Yun
-date: '2023-01-01'
+date: '2023-08-09'
 publication: 32nd USENIX Security Symposium, USENIX Security 2023, Anaheim, CA, USA, August 9-11, 2023
 publication_types:
 - '1'

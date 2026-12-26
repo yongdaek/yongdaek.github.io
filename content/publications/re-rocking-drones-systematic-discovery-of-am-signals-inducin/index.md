@@ -5,7 +5,7 @@ authors:
 - Dohyun Kim
 - Sangmin Woo
 - Yongdae Kim
-date: '2027-01-01'
+date: '2027-03-22'
 publication: 'Network and Distributed System Security Symposium (NDSS 2027)'
 publication_types:
 - '1'
